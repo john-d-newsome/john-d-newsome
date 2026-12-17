@@ -24,4 +24,4 @@ I'm developing a study using public U.S. airline fare and traffic data, with a p
 
 ## Areas of Interest
 
-Causal inference · Applied economics · Data automation · Model validation · Statistical modeling · 
+Causal inference · Applied economics · Data automation · Model validation · Statistical modeling
